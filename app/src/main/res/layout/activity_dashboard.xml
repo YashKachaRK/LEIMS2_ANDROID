@@ -250,14 +250,14 @@
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
-                    android:src="@drawable/logout"
+                    android:src="@drawable/ic_low_stock"
                     android:layout_gravity="top" />
 
                 <TextView
 
                     android:layout_height="wrap_content"
                     android:layout_width="wrap_content"
-                    android:text="Logout"
+                    android:text="Low Stock"
                     android:textStyle="bold"
                     android:textSize="14sp"
                     android:textColor="@android:color/white"
@@ -267,7 +267,7 @@
 
                     android:layout_height="wrap_content"
                     android:layout_width="wrap_content"
-                    android:text="Go to Login Page \n\n\n"
+                    android:text="Here Showing all low stock data\n\n"
                     android:textSize="12sp"
                     android:textColor="#A0A0A0"
                     android:layout_marginTop="4dp" />
@@ -293,14 +293,14 @@
                 <ImageView
                     android:layout_width="48dp"
                     android:layout_height="48dp"
-                    android:src="@drawable/ic_report"
+                    android:src="@drawable/logout"
                     android:layout_gravity="top" />
 
                 <TextView
 
                     android:layout_height="wrap_content"
                     android:layout_width="wrap_content"
-                    android:text="Report"
+                    android:text="Logout"
                     android:textStyle="bold"
                     android:textSize="14sp"
                     android:textColor="@android:color/white"
@@ -310,7 +310,7 @@
 
                     android:layout_height="wrap_content"
                     android:layout_width="wrap_content"
-                    android:text="Generate reports on equipment usage, maintenance, and inventory levels."
+                    android:text="Go to login page \n\n\n"
                     android:textSize="12sp"
                     android:textColor="#A0A0A0"
                     android:layout_marginTop="4dp" />
