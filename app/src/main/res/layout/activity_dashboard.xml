@@ -276,6 +276,7 @@
 
         <!-- Report -->
         <com.google.android.material.card.MaterialCardView
+            android:id="@+id/logout"
             android:clickable="true"
             android:focusable="true"
             android:layout_width="0dp"

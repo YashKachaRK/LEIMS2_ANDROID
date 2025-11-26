@@ -15,7 +15,7 @@ import com.google.android.material.card.MaterialCardView;
 public class dashboard extends AppCompatActivity {
 
 
-    MaterialCardView cardAdd, cardAssign, cardReturn, cardView, cardLow, cardReport;
+    MaterialCardView cardAdd, cardAssign, cardReturn, cardView, cardLow, logOut;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -29,8 +29,13 @@ public class dashboard extends AppCompatActivity {
         cardReturn = findViewById(R.id.cardReturn);
         cardView = findViewById(R.id.cardView);
         cardLow = findViewById(R.id.cardLow);
+        logOut=findViewById(R.id.logout);
 
+        logOut.setOnClickListener(v -> {
 
+            Intent intent = new Intent(dashboard.this, MainActivity.class);
+            startActivity(intent);
+        });
         // Add Equipment
         cardAdd.setOnClickListener(v -> {
             Toast.makeText(dashboard.this, "Opening Add Equipment...", Toast.LENGTH_SHORT).show();
